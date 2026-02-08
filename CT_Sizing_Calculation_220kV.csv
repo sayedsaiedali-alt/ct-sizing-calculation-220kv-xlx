@@ -1,0 +1,16 @@
+Current Date and Time (UTC): 2026-02-08 13:04:47
+
+CT Sizing Calculation Data for 220kV Systems:
+
+| Parameter                | Value       |
+|--------------------------|-------------|
+| Voltage Rating           | 220 kV     |
+| Frequency                | 50 Hz      |
+| Primary Current          | 1000 A     |
+| Secondary Current        | 5 A        |
+| Accuracy Class           | 0.5        |
+| Burden                   | 15 VA      |
+| CT Ratio                 | 200/5      |
+| Insulation Level         | 300 kV     |
+| Type of CT               | Bar CT     |
+| Number of Phases         | 3          |
