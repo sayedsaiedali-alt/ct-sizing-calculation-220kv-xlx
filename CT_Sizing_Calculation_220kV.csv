@@ -1,16 +1,1 @@
-Current Date and Time (UTC): 2026-02-08 13:04:47
-
-CT Sizing Calculation Data for 220kV Systems:
-
-| Parameter                | Value       |
-|--------------------------|-------------|
-| Voltage Rating           | 220 kV     |
-| Frequency                | 50 Hz      |
-| Primary Current          | 1000 A     |
-| Secondary Current        | 5 A        |
-| Accuracy Class           | 0.5        |
-| Burden                   | 15 VA      |
-| CT Ratio                 | 200/5      |
-| Insulation Level         | 300 kV     |
-| Type of CT               | Bar CT     |
-| Number of Phases         | 3          |
+# Advanced CT Sizing Calculation for 220kV Systems\n\n## Overview\nThis spreadsheet contains comprehensive calculations for Current Transformer (CT) sizing for 220kV systems, including primary current, secondary current, CT ratios, burden calculations, accuracy class requirements, insulation levels, and protective relay settings.\n\n## Calculations\n\n| Parameter                        | Value       | Units             | Description                                        |\n|----------------------------------|-------------|-------------------|----------------------------------------------------|\n| Primary Current                  | 1200       | A                 | The expected maximum current in the primary circuit.|\n| Secondary Current                | 5          | A                 | The current in the CT secondary circuit. |\n| CT Ratio                         | 240:5      | -                 | Ratio of primary current to secondary current.     |\n| Burden Calculations              | 0.1        | Ohms              | Total impedance load on the secondary circuit.     |\n| Accuracy Class Requirements      | Class 1    | -                 | Class of accuracy for the CT.                      |\n| Insulation Level                 | 3 kV       | kV                | Insulation level required for safe operation.      |\n| Protective Relay Settings        | 1.5         | s                 | Time delay setting for protection relay.           |\n\n## Conclusion\nThis CT sizing calculation is essential for properly selecting and verifying the performance of current transformers in 220kV systems. Make sure to evaluate all parameters according to the specific application requirements.\n
